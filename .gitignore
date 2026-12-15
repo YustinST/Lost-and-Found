@@ -1,3 +1,7 @@
 *.jwt_secret
-*.jwt_secret
 .jwt_secret
+.env
+*.env
+.vscode
+*.vscode
+*-Url
